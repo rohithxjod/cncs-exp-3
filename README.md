@@ -44,7 +44,9 @@ end
 write memory
 ```
 ### OUTPUT
-<img width="1600" height="1434" alt="image" src="https://github.com/user-attachments/assets/50932890-6758-436d-b3bd-55cbb7db7920" />
+<img width="2340" height="1379" alt="2" src="https://github.com/user-attachments/assets/bbb82ecd-5582-464e-8b6b-f47fe0ff1723" />
+
+
 
 ### RESULT
 Thus, subnetting is implemented successfully by dividing a network into multiple subnets and verifying connectivity.
@@ -115,8 +117,8 @@ end
 write memory
 ```
 ### OUTPUT
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-20 at 6 16 08 PM" src="https://github.com/user-attachments/assets/1bde3bd4-79fc-49b3-8a9b-021056909da8" />
 
-<img width="1809" height="3070" alt="05d46836-96a7-4057-95b7-6cbfaf4412f5" src="https://github.com/user-attachments/assets/aa773667-f3e5-4b22-bd32-d404d550adce" />
 
 ### RESULT
 
